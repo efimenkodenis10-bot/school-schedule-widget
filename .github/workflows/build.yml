@@ -48,4 +48,3 @@ jobs:
         with:
           name: SchoolSchedule-APK
           path: extracted/SchoolScheduleWidget/app/build/outputs/apk/debug/app-debug.apk
-concurrency:
